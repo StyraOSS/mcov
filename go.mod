@@ -1,11 +1,10 @@
 module mcov
 
 go 1.21
-
-require github.com/open-policy-agent/opa v0.70.0
+require github.com/open-policy-agent/opa v1.2.0
 
 require (
-	github.com/OneOfOne/xxhash v1.2.8 // indirect
+	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/gobwas/glob v0.2.3 // indirect
 	github.com/rcrowley/go-metrics v0.0.0-20200313005456-10cdbea86bc0 // indirect
 	github.com/xeipuuv/gojsonpointer v0.0.0-20190905194746-02993c407bfb // indirect
